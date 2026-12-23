@@ -1,0 +1,25 @@
+# Virtual environments and Python caches
+*-env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Dataset: download it from its source (see README), keep it local
+chicken_egg_system/archive/
+
+# Pretrained base weights: Ultralytics downloads them on first use
+chicken_egg_system/yolo26*.pt
+
+# Runtime output
+chicken_egg_system/temp_uploads/
+chicken_egg_system/result_output.jpg
+runs/
+
+# Local configuration and credentials
+.env
+.env.*
+kaggle.json
+
+# Gateway firmware tied to a vendor hardware document: keep local
+chicken_egg_system/rs485_temp_modbus.c
